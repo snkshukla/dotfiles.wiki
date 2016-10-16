@@ -4,7 +4,7 @@
 - Commands that don't generate much output are easy to run with Git.
 - Aliases in `.gitconfig` would work with it.
 
-##### Examples:
+  ##### Examples:
 - `Git checkout -b example`
 - `Git rm %`
 - `Git mv % target_path`
@@ -20,6 +20,12 @@
   - Stage the current file to the index
 - `Git checkout %`: `Gread`
   - Revert current file to last checked in version
-- `Gcommit`
-  - Opens a separate split window with the commit bffer.
-  - Write the message into that and close the buffer to commit your changes.
+
+####3. `Gcommit`
+- Opens a separate split window with the commit buffer.
+- Write the message into that and close the buffer to commit your changes.
+
+  ##### Advantages of `Gcommit`:
+  - Auto-completion.
+  - As the auto completion picks up the contents of the open buffers, this helps to auto-complete the name of any functions present in the buffers.
+  - `:help compl-generic`
